@@ -25,7 +25,7 @@ You can find me on [X](https://x.com/putcho01)
 
 ## Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=putcho01&theme=github-compact&hide_border=true)](https://github.com/putcho01)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=putcho01&theme=github-compact&hide_border=true)](https://github.com/putcho01)
 
 <br/>
 <br/>
