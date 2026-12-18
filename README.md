@@ -22,6 +22,10 @@ You can find me on [X](https://x.com/putcho01)
 - Google Cloud Professional Cloud Architect
 - Google Cloud Professional DevOps Engineer
 
+### Skills
+[![](https://skillicons.dev/icons?i=aws,gcp,docker)](https://skillicons.dev)
+
+[![](https://skillicons.dev/icons?i=go,githubactions,terraform)](https://skillicons.dev)
 
 ## Contribution Activity
 
